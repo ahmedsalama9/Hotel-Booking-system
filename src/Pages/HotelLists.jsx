@@ -11,6 +11,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import { useNavigate } from "react-router-dom";
 import SearchEngine from "../Components/SearchEngine";
+import FilterSidebar from "../Components/FilterSidebar";
 
 function HotelLists() {
   const hotelProperyNavgate = useNavigate();
@@ -49,7 +50,7 @@ function HotelLists() {
         {/************Main Content********************* */}
         <div className="flex items-center gap-4 mt-6 p-4 ">
           {/**************** filter side bar *****************/}
-          <div className="flex-1 border ">Here is filter</div>
+          <div className="flex-1  "><FilterSidebar/></div>
           {/********************hotels**************************** */}
 
           <div className="flex-2 ">
@@ -106,7 +107,7 @@ function HotelLists() {
                       scrollTo(0, 0);
                     }}
                   >
-                    Book Now !
+                    View Details
                   </button>
                 </div>
               </div>

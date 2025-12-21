@@ -107,7 +107,7 @@ function Payment() {
               </div>
       
               <div class="mt-4">
-                <button class="px-5 py-2 rounded-lg bg-green-600 text-white">Proceed to Payment</button>
+                <button class="px-5 py-2 rounded-lg bg-[var(--titles)] text-white cursor-pointer">Pay Now</button>
               </div>
             </div>
       

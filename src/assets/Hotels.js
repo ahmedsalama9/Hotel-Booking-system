@@ -70,12 +70,36 @@ export const newsArticles = [
 
 // ================= Hotel Categories =================
 export const hotelCategories = [
-  { category: "Luxury", description: "5-star hotels with premium services" },
-  { category: "Budget", description: "Affordable and comfortable stays" },
-  { category: "Resort", description: "Relaxing beach and mountain resorts" },
-  { category: "Business", description: "Hotels designed for corporate guests" },
-  { category: "Boutique", description: "Unique, stylish, and modern hotels" },
-  { category: "Family", description: "Hotels perfect for family vacations" },
+  {
+    id: 1,
+    category: "Luxury",
+    description: "5-star hotels with premium services",
+  },
+  {
+    id: 2,
+    category: "Budget",
+    description: "Affordable and comfortable stays",
+  },
+  {
+    id: 3,
+    category: "Resort",
+    description: "Relaxing beach and mountain resorts",
+  },
+  {
+    id: 4,
+    category: "Business",
+    description: "Hotels designed for corporate guests",
+  },
+  {
+    id: 5,
+    category: "Boutique",
+    description: "Unique, stylish, and modern hotels",
+  },
+  {
+    id: 6,
+    category: "Family",
+    description: "Hotels perfect for family vacations",
+  },
 ];
 
 // ================= Hotels Data =================

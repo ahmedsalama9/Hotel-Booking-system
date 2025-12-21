@@ -1,10 +1,13 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { hotels } from "../assets/Hotels";
-import { useBooking } from "../Context/Booking"; 
+import { useBooking } from "../Context/Booking";
 
 function CheckOut() {
-    const { booking, removeBooking } = useBooking();
-console.log("CheckOut booking state:", booking);
+  const pay = useNavigate();
+
+  const { booking, removeBooking } = useBooking();
+  console.log("CheckOut booking state:", booking);
 
   return (
     <div className="max-w-[80%] mx-auto p-4 mt-20">
@@ -46,7 +49,7 @@ console.log("CheckOut booking state:", booking);
                 </td>
                 <td className="px-4 py-3 flex flex-row gap-3">
                   <button
-                    onClick={() => removeBooking(index)} 
+                    onClick={() => removeBooking(index)}
                     className="px-3 py-1 text-sm bg-red-600 text-white rounded-md hover:bg-red-700"
                   >
                     Remove
@@ -59,7 +62,7 @@ console.log("CheckOut booking state:", booking);
       </table>
 
       <button
-      
+        onClick={() => pay("/Payment")}
         className="bg-[var(--titles)] text-[var(--text)] px-10 py-3 rounded-lg mt-13 cursor-pointer hover:bg-[var(--subtitles)] hover:text-[var(--titles)]  
       font-bold text-xl duration-300 transition-all"
       >
