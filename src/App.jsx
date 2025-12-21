@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "./Components/Header";
 import Home from "./Pages/Home";
 import HotelLists from "./Pages/HotelLists";
-import Contact from "./Pages/contact";
+import Contact from "./Pages/Contact";
 import News from "./Pages/News";
 import Services from "./Pages/Services";
 import Footer from "./Components/Footer";
@@ -31,7 +31,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/HotelLists" element={<HotelLists />} />
             <Route path="/HotelDetails/:id" element={<HotelDetails />} />
-            <Route path="/contact" element={<Contact />} />
+            <Route path="/Contact" element={<Contact />} />
             <Route path="/Services" element={<Services />} />
             <Route path="/News" element={<News />} />
             <Route path="/CheckOut" element={<CheckOut />} />
