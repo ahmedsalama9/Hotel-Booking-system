@@ -7,8 +7,72 @@ import HotelFour from "../assets/Hotel_4.jpg";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye } from "@fortawesome/free-solid-svg-icons";
+import { hotels } from "../assets/Hotels";
+import { useNavigate } from "react-router-dom";
 
+// <div className="w-[350px] h-[275px] relative group overflow-hidden rounded-lg">
+//   <img className="object-cover" src={HotelTwo} alt="" />
+//   <div className="absolute bg-black inset-0 flex flex-col justify-center opacity-0 group-hover:opacity-75 text-left text-white px-4 space-y-7 cursor-pointer transition-all duration-400 ">
+//     <h4 className="text-[#fff] text-2xl font-bold  ">
+//       {" "}
+//       Lorem ipsum dolor sit amet{" "}
+//     </h4>
+//     <p className="text-[#fff] text-[16px] font-medium">
+//       consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+//       labore et dolore magna aliqua
+//     </p>
+//     <button className="flex flex-row items-center justify-center cursor-pointer ">
+//       <p className="text-2xl ">
+//         Take a Look
+//         <FontAwesomeIcon icon={faEye} className="text-2xl " />
+//       </p>
+//     </button>
+//   </div>
+// </div>
+// {/**Third  Card */}
+// <div className="w-[350px] h-[275px] relative group overflow-hidden rounded-lg cursor-pointer">
+//   <img className="object-cover" src={HotelThree} alt="" />
+//   <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 bg-black space-y-7 text-left justify-center px-4 flex flex-col transition-all duration-400 ">
+//     <h4 className="text-[#fff] text-2xl font-bold  ">
+//       Lorem ipsum dolor sit amet
+//     </h4>
+//     <p className="text-[#fff] text-[16px] font-medium">
+//       consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+//       labore et dolore magna aliqua
+//     </p>
+//     <button className="flex flex-row items-center justify-center cursor-pointer text-white ">
+//       <p className="text-2xl ">
+//         Take a Look
+//         <FontAwesomeIcon icon={faEye} className="text-2xl " />
+//       </p>
+//     </button>
+//   </div>
+// </div>
+// {/**Four Card */}
+// <div className="relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
+//   <img
+//     className="w-[350px] h-[275px] object-cover"
+//     src={HotelFour}
+//     alt=""
+//   />
+//   <div className="absolute inset-0 bg-black opacity-0  group-hover:opacity-75 flex flex-col justify-center px-4 space-y-7 text-left transition-all duration-400 ">
+//     <h4 className="text-[#fff] text-2xl font-bold  ">
+//       Lorem ipsum dolor sit amet
+//     </h4>
+//     <p className="text-[#fff] text-[16px] font-medium">
+//       consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+//       labore et dolore magna aliqua
+//     </p>
+//     <button className="flex flex-row items-center justify-center cursor-pointer text-white ">
+//       <p className="text-2xl ">
+//         Take a Look
+//         <FontAwesomeIcon icon={faEye} className="text-2xl " />
+//       </p>
+//     </button>
+//   </div>
+// </div>
 function Welcome() {
+  const toHotels = useNavigate();
   return (
     <div className="mt-20">
       <div>
@@ -33,92 +97,29 @@ function Welcome() {
       </div>
       <div className="flex flex-row items-center justify-center gap-5 mt-16 pb-10 h-fit">
         {/**First Card */}
-        <div className="relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
-          <img className="object-cover" src={HotelOne} alt="" />
-          <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 flex flex-col text-left justify-center text-white transition-all duration-400 px-4 space-y-7 ">
-            <h4 className="text-[#fff] text-2xl font-bold  ">
-              {" "}
-              Lorem ipsum dolor sit amet{" "}
-            </h4>
-            <p className="text-[#fff] text-[16px] font-medium">
-              consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
-              labore et dolore magna aliqua
-            </p>
-            <button className="flex flex-row items-center justify-center cursor-pointer ">
-              <p className="text-2xl ">
-                Take a Look{" "}
-                <FontAwesomeIcon icon={faEye} className="text-2xl " />
+        {hotels.slice(0, 4).map((item) => (
+          <div className="relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
+            <img className="object-cover" src={item.featureImg} alt="" />
+            <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 flex flex-col text-left justify-center text-white transition-all duration-400 px-4 space-y-7 ">
+              <h4 className="text-[#fff] text-2xl font-bold  "> {item.name}</h4>
+              <p className="text-[#fff] text-[16px] font-medium">
+                {item.about}
               </p>
-            </button>
+              <button onClick={() => toHotels(`/HotelDetails/${item._id}`)} className="flex flex-row items-center justify-center cursor-pointer bg-white text-black px-2 py-1 rounded-lg hover:scale-105 duration-500 ">
+                <span className="text-2xl ">
+                  Take a Look
+                  <FontAwesomeIcon icon={faEye} className="text-2xl " />
+                </span>
+              </button>
+            </div>
           </div>
-        </div>
-        {/**Second Card */}
-        <div className="w-[350px] h-[275px] relative group overflow-hidden rounded-lg">
-          <img className="object-cover" src={HotelTwo} alt="" />
-          <div className="absolute bg-black inset-0 flex flex-col justify-center opacity-0 group-hover:opacity-75 text-left text-white px-4 space-y-7 cursor-pointer transition-all duration-400 ">
-            <h4 className="text-[#fff] text-2xl font-bold  ">
-              {" "}
-              Lorem ipsum dolor sit amet{" "}
-            </h4>
-            <p className="text-[#fff] text-[16px] font-medium">
-              consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
-              labore et dolore magna aliqua
-            </p>
-            <button className="flex flex-row items-center justify-center cursor-pointer ">
-              <p className="text-2xl ">
-                Take a Look
-                <FontAwesomeIcon icon={faEye} className="text-2xl " />
-              </p>
-            </button>
-          </div>
-        </div>
-        {/**Third  Card */}
-        <div className="w-[350px] h-[275px] relative group overflow-hidden rounded-lg cursor-pointer">
-          <img className="object-cover" src={HotelThree} alt="" />
-          <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 bg-black space-y-7 text-left justify-center px-4 flex flex-col transition-all duration-400 ">
-            <h4 className="text-[#fff] text-2xl font-bold  ">
-              Lorem ipsum dolor sit amet
-            </h4>
-            <p className="text-[#fff] text-[16px] font-medium">
-              consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
-              labore et dolore magna aliqua
-            </p>
-            <button className="flex flex-row items-center justify-center cursor-pointer text-white ">
-              <p className="text-2xl ">
-                Take a Look
-                <FontAwesomeIcon icon={faEye} className="text-2xl " />
-              </p>
-            </button>
-          </div>
-        </div>
-        {/**Four Card */}
-        <div className="relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
-          <img
-            className="w-[350px] h-[275px] object-cover"
-            src={HotelFour}
-            alt=""
-          />
-          <div className="absolute inset-0 bg-black opacity-0  group-hover:opacity-75 flex flex-col justify-center px-4 space-y-7 text-left transition-all duration-400 ">
-            <h4 className="text-[#fff] text-2xl font-bold  ">
-              Lorem ipsum dolor sit amet
-            </h4>
-            <p className="text-[#fff] text-[16px] font-medium">
-              consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
-              labore et dolore magna aliqua
-            </p>
-            <button className="flex flex-row items-center justify-center cursor-pointer text-white ">
-              <p className="text-2xl ">
-                Take a Look
-                <FontAwesomeIcon icon={faEye} className="text-2xl " />
-              </p>
-            </button>
-          </div>
-        </div>
+        ))}
       </div>
-      <button className="bg-[var(--titles)] text-[var(--button)] px-6 py-2 rounded-lg font-semibold mx-auto block hover:scale-105 transition duration-300 cursor-pointer ">
-  View All
-</button>
-<br></br>
+
+      <button onClick={() => toHotels("/HotelLists")} className="bg-[var(--titles)] text-[var(--button)] px-6 py-2 rounded-lg font-semibold mx-auto block hover:scale-105 transition duration-300 cursor-pointer ">
+        View All
+      </button>
+      <br></br>
     </div>
   );
 }

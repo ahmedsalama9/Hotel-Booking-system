@@ -25,3 +25,7 @@ input {
 button {
   cursor: pointer;
 }
+
+.payment .cl-userButtonAvatarBox {
+  display: none !important;
+}

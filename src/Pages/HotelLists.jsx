@@ -36,7 +36,6 @@ function HotelLists() {
       <div className="w-[60%] mx-auto">
         {/***************top section(serach enging,  list/grid toggle , number of hotel found, sort by  ) ****************/}
         <div>
-        
           <div className="mx-auto mt-5">
             <select className="text-xl px-11 py-2 bg-[#eee] overflow-hidden rounded-lg cursor-pointer">
               <option value="">Featured</option>
@@ -50,7 +49,9 @@ function HotelLists() {
         {/************Main Content********************* */}
         <div className="flex items-center gap-4 mt-6 p-4 ">
           {/**************** filter side bar *****************/}
-          <div className="flex-1  "><FilterSidebar/></div>
+          <div className="flex-1  ">
+            <FilterSidebar />
+          </div>
           {/********************hotels**************************** */}
 
           <div className="flex-2 ">
@@ -71,7 +72,13 @@ function HotelLists() {
                       icon={faHeart}
                       className="bg-black/40 p-2 rounded-full hover:scale-110 transition-transform cursor-pointer"
                     />
-                    <span className="bg-[var(--titles)] text-[var(--text)] text-xs px-3 py-1 rounded-lg">
+                    <span
+                      onClick={() => {
+                        hotelProperyNavgate(`/category/${item.category}`);
+                        scrollTo(0, 0);
+                      }}
+                      className="bg-[var(--titles)] text-[var(--text)] text-xs px-3 py-1 rounded-lg"
+                    >
                       {item.category}
                     </span>
                   </div>

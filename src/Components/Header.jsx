@@ -87,10 +87,11 @@ function Header() {
 
               <SignedIn>
                 <UserButton />
-                <button  
-                onClick={()=> hotelNavBtn("/AddHotel")}          
-                className="bg-[var(--text)] text-[var(--titles)] px-4 py-1 rounded-lg cursor-pointer text-[18px] font-medium hover:scale-103 duration-300 transition-easeInOut"
-                >List your Hotel 
+                <button
+                  onClick={() => hotelNavBtn("/AddHotel")}
+                  className="bg-[var(--text)] text-[var(--titles)] px-4 py-1 rounded-lg cursor-pointer text-[18px] font-medium hover:scale-103 duration-300 transition-easeInOut"
+                >
+                  List your Hotel
                 </button>
               </SignedIn>
             </div>

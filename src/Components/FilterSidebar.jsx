@@ -1,14 +1,11 @@
-import React from "react";
+import React, { useState } from "react";
 import { hotels } from "../assets/Hotels";
 
 function FilterSidebar() {
   return (
     <aside className="w-72 h-fit sticky top-6 p-6 bg-white border border-gray-200 rounded-2xl shadow-sm">
-      
       {/* Header */}
-      <h2 className="text-lg font-semibold mb-6 tracking-tight">
-        Filters
-      </h2>
+      <h2 className="text-lg font-semibold mb-6 tracking-tight">Filters</h2>
 
       {/* Category */}
       <div className="mb-8">
@@ -17,16 +14,14 @@ function FilterSidebar() {
         </h3>
 
         <div className="space-y-3 text-sm">
-          {hotels.map((itemCat) => (
-            <div
-              key={itemCat.id}
-              className="flex items-center justify-between"
-            >
+          {hotels.map((itemCat, index) => (
+            <div key={index} className="flex items-center justify-between">
               <label className="flex items-center gap-3 cursor-pointer group">
                 <input
                   type="checkbox"
                   className="h-4 w-4 rounded border-gray-300 accent-blue-600 focus:ring-2 focus:ring-blue-500"
                   value={itemCat.category}
+                  onChange={(e) => setCatFilter(e.target.value)}
                 />
                 <span className="text-gray-700 group-hover:text-blue-600 transition">
                   {itemCat.category}

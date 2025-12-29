@@ -30,7 +30,7 @@ function HotelDetails() {
 
   //next btn
   const nextSliding = () => {
-    setSliding(((prev) => prev + 1) % hotelProperty.image.length);
+    setSliding((prev) => (prev + 1) % hotelProperty.image.length);
   };
 
   //prev btn

@@ -7,6 +7,11 @@ import hotel5 from "../assets/Hotel_4.jpg";
 import Mekkah from "../assets/mekkah.jpg";
 import Lux from "../assets/lux.jpg";
 
+import Pyramids from "../assets/pyramids.jpg";
+import Riydha from "../assets/riyadh.jpg";
+import Luxor from "../assets/luxor.jpg";
+import Turkey from "../assets/turkey.jpg";
+import Dubai from "../assets/dubai.jpg";
 export const assetImg = { Mekkah, Lux };
 
 // ================= Services =================
@@ -74,31 +79,39 @@ export const hotelCategories = [
     id: 1,
     category: "Luxury",
     description: "5-star hotels with premium services",
+    image: hotel1,
+
   },
   {
     id: 2,
     category: "Budget",
     description: "Affordable and comfortable stays",
+    image: hotel2,
   },
   {
     id: 3,
     category: "Resort",
     description: "Relaxing beach and mountain resorts",
+    image: hotel3,
   },
   {
     id: 4,
     category: "Business",
     description: "Hotels designed for corporate guests",
+    image: hotel4,
   },
   {
     id: 5,
     category: "Boutique",
     description: "Unique, stylish, and modern hotels",
+    image: hotel5,
   },
   {
     id: 6,
     category: "Family",
     description: "Hotels perfect for family vacations",
+    image: hotel3,
+
   },
 ];
 
@@ -260,5 +273,49 @@ export const testimonials = [
       "Family Comfort Stay was perfect for our kids. They enjoyed the play area and pool every day.",
     rating: 4,
     hotelId: "hotel6",
+  },
+];
+
+// ================= Destination =================
+export const Destination = [
+  {
+    id: 1,
+    image: Pyramids,
+    title: "Cairo",
+    city: "Cairo"
+  },
+  {
+    id: 2,
+    image: Dubai,
+    title: "Dubai",
+    city: "Dubai"
+  },
+  {
+    id: 3,
+    image: Riydha,
+    title: "Orlando",
+    city: "Orlando"
+
+  },
+  {
+    id: 4,
+    image: Luxor,
+    title: "London",
+    city: "London"
+
+  },
+  {
+    id: 5,
+    image: Turkey,
+    title: "Paris",
+    city: "Paris"
+  },
+  
+  {
+    id: 6,
+    image: Turkey,
+    title: "Maldives",
+    city: "Maldives"
+
   },
 ];
