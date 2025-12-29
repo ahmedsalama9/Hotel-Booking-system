@@ -12,7 +12,7 @@ function SearchEngine() {
   });
 
   return (
-    <section className="p-6 relative -top-30 w-[60%] mx-auto">
+    <section className="p-6 relative -top-30 xl:w-[60%] lg:w-[60%] md:w-[80%] w-[90%] mx-auto">
       {hotels.length > 0 ? (
         <form
           action=""

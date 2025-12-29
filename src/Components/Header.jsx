@@ -41,8 +41,8 @@ function Header() {
         </motion.div>
 
         {/* Social Media + Login */}
-        <div className="flex flex-row items-center gap-10 cursor-pointer">
-          <div className="flex flex-row gap-2 items-center">
+        <div className=" flex flex-row items-center gap-10 cursor-pointer">
+          <div className="xl:flex lg:flex md:flex hidden flex-row gap-2 items-center">
             <FontAwesomeIcon
               icon={faFacebook}
               className="text-[18px] hover:scale-125 duration-300"
@@ -73,7 +73,7 @@ function Header() {
             <div className="flex flex-row-reverse gap-8">
               <SignedOut>
                 <SignInButton>
-                  <button className="hidden md:block text-center bg-[var(--subtitles)] text-white px-5 py-2 rounded-lg cursor-pointer text-[18px] font-medium hover:scale-105 duration-200">
+                  <button className=" text-center bg-[var(--subtitles)] text-white px-5 py-2 rounded-lg cursor-pointer text-[18px] font-medium hover:scale-105 duration-200">
                     Join Now
                     <span className="hover:animate-pulse ">
                       <FontAwesomeIcon
@@ -104,7 +104,7 @@ function Header() {
         initial={{ y: "-400px", opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1, ease: "easeInOut" }}
-        className="md:w-[50%] mx-auto flex flex-row justify-around items-center gap-15 
+        className="w-[80%] mx-auto flex flex-row justify-around items-center gap-15 
         md:mt-5 bg-[var(--titles)] bg-opacity-70 backdrop-blur-md text-white p-6 text-xl md:rounded-[20px] cursor-pointer"
       >
         <div>
@@ -119,7 +119,7 @@ function Header() {
           </button>
         </div>
 
-        <ul className="md:flex flex-row items-center justify-center gap-5 hidden">
+        <ul className="xl:flex lg:flex md:hidden hidden flex-row items-center justify-center gap-5 hidden">
           <NavLink
             to="/"
             className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg transition-all duration-300"
@@ -156,7 +156,7 @@ function Header() {
         {/* Mobile menu button */}
         <div
           onClick={() => setVisible(!visible)}
-          className="flex flex-col items-end cursor-pointer md:hidden"
+          className="xl:hidden lg:hidden md:flex flex flex-col items-end cursor-pointer "
         >
           <span className="bg-[#F9F6F3] w-8 h-1 rounded-full mt-1"></span>
           <span className="bg-[#F9F6F3] w-5 h-1 rounded-full mt-1"></span>
@@ -174,21 +174,36 @@ function Header() {
             animate={{ x: 0, opacity: 1 }}
             transition={{ duration: 1, ease: "easeInOut" }}
             exit={{ opacity: 0 }}
-            className="flex flex-col gap-5 px-10 text-[var(--text)] bg-[var(--titles)] bg-opacity-90 backdrop-blur-md text-xl font-bold mt-5 md:hidden w-[80%] mx-auto rounded-xl p-5"
+            className="xl:hidden lg:hidden md:flex flex flex-col gap-5 px-10 text-[var(--text)] bg-[var(--titles)] bg-opacity-90 backdrop-blur-md text-xl font-bold mt-5  w-[80%] mx-auto rounded-xl p-5"
           >
-            <NavLink className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg">
+            <NavLink
+              to="/"
+              className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg"
+            >
               Home
             </NavLink>
-            <NavLink className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg">
+            <NavLink
+              to="/HotelLists"
+              className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg"
+            >
               Hotel Lists
             </NavLink>
-            <NavLink className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg">
+            <NavLink
+              to="/Services"
+              className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg"
+            >
               Our Services
             </NavLink>
-            <NavLink className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg">
+            <NavLink
+              to="/contact"
+              className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg"
+            >
               Contact Us
             </NavLink>
-            <NavLink className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg">
+            <NavLink
+              to="/news"
+              className="hover:bg-[var(--text)] hover:text-[var(--titles)] p-1 rounded-lg"
+            >
               News
             </NavLink>
           </motion.ul>

@@ -19,7 +19,7 @@ import "swiper/css/pagination";
 import "swiper/css/scrollbar";
 import { useNavigate } from "react-router-dom";
 
-function UniqueProperties() { 
+function UniqueProperties() {
   const hotelNavBtnH = useNavigate();
   return (
     <div className="w-[90%] mx-auto">
@@ -36,12 +36,28 @@ function UniqueProperties() {
       <Swiper
         modules={[Navigation, Pagination, Scrollbar, A11y]}
         spaceBetween={30}
-        slidesPerView={5}
         navigation
         pagination={{ clickable: true }}
         scrollbar={{ draggable: true }}
         grabCursor={true}
         className="mt-12"
+        breakpoints={{
+          0: {
+            slidesPerView: 1,
+          },
+          640: {
+            slidesPerView: 2,
+          },
+          768: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 3,
+          },
+          1280: {
+            slidesPerView:4,
+          },
+        }}
       >
         {hotels.map((item, index) => (
           <SwiperSlide key={index}>
@@ -86,12 +102,15 @@ function UniqueProperties() {
                   <FontAwesomeIcon icon={faMoneyBill1} /> {item.pricePerNight}{" "}
                   <span className="text-xs">EGP</span>
                 </p>
-                <button 
-                onClick={()=>{
-                  hotelNavBtnH(`/HotelDetails/${item._id}`);
-                  scrollTo(0,0);
-                }}
-                className="bg-[var(--titles)] w-fit mx-auto text-[var(--text)] px-4 py-1 mt-6 mb-6 rounded-lg cursor-pointer">Book Now !</button>
+                <button
+                  onClick={() => {
+                    hotelNavBtnH(`/HotelDetails/${item._id}`);
+                    scrollTo(0, 0);
+                  }}
+                  className="bg-[var(--titles)] w-fit mx-auto text-[var(--text)] px-4 py-1 mt-6 mb-6 rounded-lg cursor-pointer"
+                >
+                  Book Now !
+                </button>
               </div>
             </div>
           </SwiperSlide>

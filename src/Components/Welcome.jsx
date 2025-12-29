@@ -77,7 +77,7 @@ function Welcome() {
     <div className="mt-20">
       <div>
         <div className="flex flex-col items-center justify-center">
-          <h2 className="text-[85px] h-10">
+          <h2 className="xl:text-[85px] lg:text-[75px] md:text-[65px] text-[50px] h-10">
             Discover the
             <span className="text-black">
               <span className="text-[var(--button)] font-bold logo-font bg-[var(--titles)] ">
@@ -95,12 +95,12 @@ function Welcome() {
           </p>
         </div>
       </div>
-      <div className="flex flex-row items-center justify-center gap-5 mt-16 pb-10 h-fit">
+      <div className="grid xl:grid-cols-4 lg:grid-cols-2 md:grid-cols-2  grid-cols-1 items-center justify-center gap-5 mt-16 pb-10 h-fit xl:w-[85%] w-[90%] mx-auto">
         {/**First Card */}
         {hotels.slice(0, 4).map((item) => (
-          <div className="relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
+          <div className=" relative group w-[350px] h-[275px] overflow-hidden rounded-lg cursor-pointer">
             <img className="object-cover" src={item.featureImg} alt="" />
-            <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 flex flex-col text-left justify-center text-white transition-all duration-400 px-4 space-y-7 ">
+            <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-75 flex  flex-col text-left justify-center text-white transition-all duration-400 px-4 space-y-7 ">
               <h4 className="text-[#fff] text-2xl font-bold  "> {item.name}</h4>
               <p className="text-[#fff] text-[16px] font-medium">
                 {item.about}
